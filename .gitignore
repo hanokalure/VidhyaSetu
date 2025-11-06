@@ -1,0 +1,34 @@
+cat > .gitignore << EOF
+# Logs
+logs/
+*.log
+
+# Database and backups
+*.db
+*.sqlite3
+backups/
+
+# Site configurations (sensitive data)
+sites/erp.local/site_config.json
+sites/erp.local/private/
+sites/erp.local/public/files/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Frappe specific
+*.egg-info/
+.coverage
+.venv
+EOF
